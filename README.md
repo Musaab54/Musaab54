@@ -26,4 +26,4 @@ I'm focused on offensive security and threat intelligence. I train on Hack The B
 - CyberTalents bootcamp
 
 ## Projects
-- **[Mini Shop](link)**:
+- **[Mini Shop](https://github.com/Musaab54/mini-shop)**: Flask e-commerce app built to practice web application security. Implements CSRF protection, CSP, security headers, rate limiting, and password hashing.
