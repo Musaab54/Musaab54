@@ -26,6 +26,4 @@ I'm focused on offensive security and threat intelligence. I train on Hack The B
 - CyberTalents bootcamp
 
 ## Projects
-- **[Detection Lab](link)**: [1-2 lines: what you built, tools used, what you learned]
-- **[HTB write-ups](link)**: [number of machines, rank, 1-2 standout boxes]
 - **[Recon methodology](link)**:
