@@ -26,4 +26,4 @@ I'm focused on offensive security and threat intelligence. I train on Hack The B
 - CyberTalents bootcamp
 
 ## Projects
-- **[Recon methodology](link)**:
+- **[Mini Shop](link)**:
