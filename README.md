@@ -1,7 +1,7 @@
 # Hi, I'm Musaab 👋
 Junior penetration tester and threat intelligence analyst | CS & AI graduate, Helwan University (2024) | EC-Council CTIA
 
-[LinkedIn](https://www.linkedin.com/in/mosab-shaheen-9a1855202/) · [email](mailto:musaabshahein@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/musaabshaheen/) · [email](mailto:musaabshahein@gmail.com)
 
 ## About
 I'm focused on offensive security and threat intelligence. I train on Hack The Box, practice bug bounty-style recon, and have completed DEPI Penetration Tester training. I'm looking for an entry-level pentesting or threat intel role.
